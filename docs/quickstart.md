@@ -11,7 +11,7 @@ The kit is not published to a package registry yet. From a checkout or
 a vendored copy:
 
 ```bash
-uv tool install --from "git+https://github.com/kylebrodeur/docs-policy-kit@v0.1.0" docs-policy-kit
+uv tool install --from "git+https://github.com/kylebrodeur/docs-policy-kit@v0.1.1" docs-policy-kit
 ```
 
 Or run it straight from a checkout without installing:

@@ -22,7 +22,7 @@ The kit is not in a package registry yet. From a checkout or a vendored
 copy (facts checked 2026-10-22 against `uv` and `docpol` 0.1.0):
 
 ```bash
-uv tool install --from "git+https://github.com/kylebrodeur/docs-policy-kit@v0.1.0" docs-policy-kit   # package name, not the script name
+uv tool install --from "git+https://github.com/kylebrodeur/docs-policy-kit@v0.1.1" docs-policy-kit   # package name, not the script name
 # or run without installing:
 uv run --project <path-to-kit> docpol --help
 ```
